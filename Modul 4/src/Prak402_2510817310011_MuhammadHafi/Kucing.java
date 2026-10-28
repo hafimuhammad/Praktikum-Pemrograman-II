@@ -1,4 +1,6 @@
-package Prak402_2510817310011_MuhammadHafi;
+package
+
+import Prak401_251081731011_MuhammadHafi.HewanPeliharaan;
 
 public class Kucing extends HewanPeliharaan {
     private String warnaBulu;
